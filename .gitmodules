@@ -1,4 +1,4 @@
 [submodule "crazyflie_cpp"]
 	path = crazyflie_cpp
 	url = https://github.com/Lorite/crazyflie_cpp.git
-	branch = lorite/extpose-timestamp
+	branch = lorite/port-2026-12
